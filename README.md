@@ -5,7 +5,6 @@ Desenvolvedor **Python** com experiência em Back-end, infraestrutura e automaç
 ## 🚀 Sobre mim
 
 - 🔭 Atualmente trabalhando com desenvolvimento de APIs e automações
-- 🌱 Estudando Kubernetes
 - 💡 Foco em código limpo, testes automatizados com Pytest e boas práticas de infraestrutura
 - 📫 Fale comigo: felipee_oliveira02@outlook.com
 
